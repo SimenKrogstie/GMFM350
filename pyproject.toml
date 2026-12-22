@@ -28,4 +28,7 @@ dependencies = [
     "stackstac>=0.5.1",
     "scikit-learn>=1.9.1",
     "tensorflow>=2.21.0",
+    "osmnx>=2.2.0",
+    "torch>=2.15.0",
+    "torchgeo>=0.10.1",
 ]
